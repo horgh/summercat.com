@@ -1,5 +1,5 @@
 name = "summercat-www"
-compatibility_date = "2026-09-28"
+compatibility_date = "2026-12-16"
 
 # Both hostnames serve the site directly.
 routes = [
