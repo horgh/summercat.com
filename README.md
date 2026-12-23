@@ -21,7 +21,9 @@ for GitHub Actions.
 - `CLOUDFLARE_ACCOUNT_ID` is the ID of the account that owns the Worker.
 - `CLOUDFLARE_API_TOKEN` is an account-owned API token with the
   [Workers Editor role](https://developers.cloudflare.com/workers/authorization/workers/)
-  scoped to `summercat-www`.
+  scoped to `summercat-www` and **Workers Routes → Write** scoped to
+  the `summercat.com` zone.
 
-The custom domains are managed in Cloudflare. The workflow only deploys
-new versions of the existing Worker.
+[Wrangler](wrangler.toml) manages both `summercat.com` and
+`www.summercat.com`. Both serve the site directly. The `workers.dev`
+address and preview URLs are disabled.
