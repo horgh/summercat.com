@@ -24,6 +24,9 @@ for GitHub Actions.
   scoped to `summercat-www` and **Workers Routes → Write** scoped to
   the `summercat.com` zone.
 
+Only the workflow's `deploy` job gets these secrets. The `build` job runs
+`make site` on a different machine, so build tools cannot read the token.
+
 [Wrangler](wrangler.toml) manages both `summercat.com` and
 `www.summercat.com`. Both serve the site directly. The `workers.dev`
 address and preview URLs are disabled.
