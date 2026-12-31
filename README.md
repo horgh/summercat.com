@@ -2,10 +2,10 @@
 
 ## Publishing
 
-Push to `master` to publish the site. The [Deploy workflow](.github/workflows/deploy.yml)
+Push to `main` to publish the site. The [Deploy workflow](.github/workflows/deploy.yml)
 runs `make site` and uploads `build/` to the `summercat-www` Cloudflare Worker.
 To redeploy without a new commit, select **Actions → Deploy → Run workflow**
-and choose `master`.
+and choose `main`.
 
 ## Local build
 
